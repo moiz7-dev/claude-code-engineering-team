@@ -17,9 +17,6 @@ Hand it a broad task. A Manager plans it, a Designer, Developer and QA build it,
 
 > 💬 I built this for myself and used it for a long time. Now I'm sharing it with you, so you can get your own tasks done with a team too. [Read why](#why)
 
-> [!NOTE]
-> Unofficial community project. Not affiliated with, endorsed by, or sponsored by Anthropic.
-
 **eng-team** (the "eng team" for Claude) is a Claude Code skill and plugin, hosted here on GitHub, that turns Claude Code into a small, multi-agent engineering team. A Manager (the skill) plans the work into tickets, and Designer, Developer and QA subagents carry them out, with a QA gate before anything counts as done. It is designed to keep token cost low while keeping quality high.
 
 **Install in one minute** (inside Claude Code):
