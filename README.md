@@ -50,7 +50,7 @@ Then run `/eng-team <your task>`. More options: [Install](#install).
 <a id="why"></a>
 ## 💬 Why I built this
 
-I made this for myself. I wanted to work through tasks with a small AI team (a Manager, a Designer, a Developer and QA) instead of asking one agent to do everything. I used it for a long time and kept refining it as I went. Now I am sharing it so you can get your own tasks done with a team too. Feedback, ideas and contributions are very welcome: use [Discussions](https://github.com/moiz7-dev/claude-code-engineering-team/discussions), open an [issue](https://github.com/moiz7-dev/claude-code-engineering-team/issues), or read [CONTRIBUTING.md](CONTRIBUTING.md). This is an unofficial community project.
+I made this for myself. I wanted to work through tasks with a small AI team (a Manager, a Designer, a Developer and QA) instead of asking one agent to do everything. I used it for a long time and kept refining it as I went. Now I am sharing it so you can get your own tasks done with a team too. Feedback, ideas and contributions are very welcome: use [Discussions](https://github.com/moiz7-dev/claude-code-engineering-team/discussions), open an [issue](https://github.com/moiz7-dev/claude-code-engineering-team/issues), or read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 <a id="strengths"></a>
 ## ⭐ Key strengths
@@ -502,13 +502,6 @@ eng-team shares one repo digest instead of re-exploring, points to files instead
 </details>
 
 <details>
-<summary>Is eng-team an official Claude or Anthropic project?</summary>
-
-No. It is an unofficial community project for Claude Code, not affiliated with, endorsed by, or sponsored by Anthropic, and not related to other repositories with similar names. Check the repository owner and `plugin.json` when comparing "eng team" projects on GitHub.
-
-</details>
-
-<details>
 <summary>Where can I find the Claude Code skill and subagent files?</summary>
 
 The Manager skill is [`skills/eng-team/SKILL.md`](skills/eng-team/SKILL.md) and the Designer, Developer and QA subagents are in [`agents/`](agents/). The plugin manifests are in [`.claude-plugin/`](.claude-plugin/).
@@ -592,8 +585,5 @@ Yes: set `language` and `tone: technical` in the config.
 - Bugs: [open an issue](https://github.com/moiz7-dev/claude-code-engineering-team/issues).
 - Want to contribute? Pick a [good first issue](https://github.com/moiz7-dev/claude-code-engineering-team/labels/good%20first%20issue) and read [CONTRIBUTING.md](CONTRIBUTING.md).
 - Security problems: see [SECURITY.md](SECURITY.md), do not open a public issue.
-
-> [!NOTE]
-> Unofficial community project. Not affiliated with, endorsed by, or sponsored by Anthropic.
 
 <sub>Keywords: eng team, engineering team, Claude, Claude Code, Claude Code skill, Claude Code plugin, Claude Code subagents, GitHub, multi-agent, agentic workflow, AI engineering team, QA gate, token efficiency.</sub>
