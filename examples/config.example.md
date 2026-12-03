@@ -16,5 +16,6 @@ permissions.deploy: false
 permissions.db_writes: false
 permissions.auto_confirm_forms: false
 
+project_memory: true         # keep CLAUDE.md and memory notes up to date
 strict_order: false          # true enables the "strict order" rule
 max_concurrent_agents: 6

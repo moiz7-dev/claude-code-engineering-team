@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 - 2026-12-03
+
+- Notes first: questions about the project are answered from `CLAUDE.md`, memory and the team board before any code is read.
+- Project memory upkeep: the team keeps `CLAUDE.md` and auto-memory current. Turn it off with `project_memory: false`.
+
 ## 1.0.4 - 2026-11-23
 
 - ClaudePluginHub listing badge.

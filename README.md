@@ -10,7 +10,7 @@ Hand it a broad task. A Manager plans it, a Designer, Developer and QA build it,
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757.svg)](#install)
-[![Version 1.0.4](https://img.shields.io/badge/version-1.0.4-blue.svg)](CHANGELOG.md)
+[![Version 1.1.0](https://img.shields.io/badge/version-1.1.0-blue.svg)](CHANGELOG.md)
 [![Listed on ClaudePluginHub](https://www.claudepluginhub.com/badge/moiz7-dev-eng-team)](https://www.claudepluginhub.com/plugins/moiz7-dev-eng-team?ref=badge)
 
 </div>
@@ -255,6 +255,8 @@ Every brief the Manager sends names the member's persona, gives the board path, 
 3. A Developer runs recon (no code changes): skims `CLAUDE.md`/README, stack, build/test/lint commands and folder layout, then appends a "Repo notes" digest to `brief.md` (about 40 lines). The Manager does not explore the repo itself, and recon runs only once.
 4. If a real doubt would change the plan, the Manager asks you once, in a single batch with a recommended pick. Otherwise it picks sensible defaults and records them.
 
+The team also keeps `CLAUDE.md` (and memory, where available) updated with what is done and pending, and answers questions about your project from those notes first. Set `project_memory: false` to stop it writing them.
+
 ### 3. 🤝 Kickoff meeting
 
 The Manager decides team size and specialties, writes `roster.md`, then spawns the kickoff roles in parallel, all in planning mode with no code changes:
@@ -409,6 +411,7 @@ Optional. Copy [`examples/config.example.md`](examples/config.example.md) to `.e
 | `permissions.deploy` | `false` | Same for deploys and releases. |
 | `permissions.db_writes` | `false` | Same for SQL write queries and migrations on non-local databases. |
 | `permissions.auto_confirm_forms` | `false` | Tick ordinary confirm checkboxes and submit ordinary forms without asking. |
+| `project_memory` | `true` | Keeps `CLAUDE.md` and memory notes up to date automatically. |
 | `strict_order` | `false` | Enables the "strict order" rule. |
 | `max_concurrent_agents` | `6` | Soft cap on concurrently running agents. |
 
@@ -431,6 +434,7 @@ permissions.deploy: false
 permissions.db_writes: false
 permissions.auto_confirm_forms: false
 
+project_memory: true         # keep CLAUDE.md and memory notes up to date
 strict_order: false          # true enables the "strict order" rule
 max_concurrent_agents: 6
 ```
